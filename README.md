@@ -72,4 +72,4 @@ Author
 Sowmiya Muthukrishnan
 -GitHub: [![GitHub](https://img.shields.io/badge/GitHub-Sowmiyazz-black?logo=github)](https://github.com/Sowmiyazz)
 -LinkedIn: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sowmiya-blue?logo=linkedin)](https://www.linkedin.com/in/Sowmiya/)
-- Email: sowmiyamuthukrishnan22@gamil.com
+- Email: sowmiyamuthukrishnan22@gmail.com
